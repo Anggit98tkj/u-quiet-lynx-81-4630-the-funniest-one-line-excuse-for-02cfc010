@@ -4,7 +4,7 @@
 
 # The Funniest One-Line Excuse for Being Late
 
-A tiny Python program that writes one dry, specific, human excuse for being late to `/output/entry.txt` (one line, 110 characters).
+A tiny Python program that writes one dry, specific, human excuse for being late to `/output/entry.txt` (one line, 109 characters).
 
 ## Run
 
